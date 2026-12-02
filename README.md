@@ -26,6 +26,42 @@ Ricuicui is freemium: the core app costs nothing to install, Ricuicui Pro adds l
 
 [Download](https://ricuicui.com/en/)
 
+## Installation
+
+**Mac et Linux** · Terminal
+```bash
+curl -fsSL https://ricuicui.com/installer.sh | sh
+```
+
+**Windows 10 et 11** · PowerShell
+```powershell
+irm https://ricuicui.com/installer.ps1 | iex
+```
+
+Le script reconnaît le système et la puce (Apple Silicon ou Intel), vérifie l'empreinte SHA-256 du paquet publiée sur ricuicui.com, puis installe Ricuicui dans votre dossier personnel, sans droits d'administrateur. Sur Mac, la notarisation d'Apple est aussi vérifiée. La version Linux est en préparation : la même commande l'installera dès sa sortie.
+
+*The script detects your system and chip, checks the package's SHA-256 against the one published on ricuicui.com, then installs Ricuicui in your home folder, with no admin rights. The Linux version is coming soon.*
+
+**Ricuicui Ingénieur** (Engineer edition)
+```bash
+curl -fsSL https://ricuicui.com/installer.sh | sh -s -- --ingenieur
+```
+```powershell
+$env:RICUICUI_EDITION='ingenieur'; irm https://ricuicui.com/installer.ps1 | iex
+```
+
+**Désinstaller** · *Uninstall* (vos données sont gardées ; ajoutez `--tout` sur Mac et Linux pour les retirer aussi)
+```bash
+curl -fsSL https://ricuicui.com/desinstaller.sh | sh
+```
+```powershell
+irm https://ricuicui.com/desinstaller.ps1 | iex
+```
+
+Lire les scripts avant de les lancer · *Read the scripts first* : [installer.sh](https://ricuicui.com/installer.sh) · [installer.ps1](https://ricuicui.com/installer.ps1) · [installation.txt](https://ricuicui.com/installation.txt) · Plus de détails : [ricuicui.com/ia-locale/terminal](https://ricuicui.com/ia-locale/terminal)
+
+Vous préférez un fichier à double-cliquer ? · *Prefer a regular installer?* [ricuicui.com/telecharger](https://ricuicui.com/telecharger)
+
 ---
 
 Édité par Tony dev web, France.
