@@ -2,6 +2,8 @@
 **L'écosystème de travail local pour les professionnels, dopé à l'IA française.**
 Site officiel : [ricuicui.com](https://ricuicui.com)
 
+**Article :** [Ricuicui + Pioupiou JEPA v1.7 : l'IA locale et gratuite, sans carte graphique](https://github.com/ricuicui/ricuicui/blob/main/articles/ricuicui-pioupiou-1.7.md) · *Free local AI with no graphics card*
+
 ## En français
 
 Ricuicui est un écosystème de travail pour les professionnels, sur Mac et Windows : un navigateur, une IA, des agents et des outils réunis dans une seule appli.
