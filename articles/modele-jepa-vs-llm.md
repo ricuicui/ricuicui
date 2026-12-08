@@ -9,7 +9,7 @@
 
 ### Pourquoi ce test
 
-Aujourd'hui, l'IA en local veut presque toujours dire un grand modèle de langue (LLM) et une carte graphique. Un LLM prédit le *mot* suivant et refait tout son calcul, sur des milliards de paramètres, à chaque mot lu ou écrit. L'idée JEPA (*Joint Embedding Predictive Architecture*, proposée par [Yann LeCun](https://openreview.net/forum?id=BZ5a1r-kVsf)) prend un autre chemin : le modèle apprend à représenter le *sens* d'une phrase par une courte liste de nombres, et à prédire le sens de ce qui vient ensuite, sans passer par les mots. Pioupiou JEPA est un petit modèle construit sur cette idée, écrit en Rust, intégré à [Ricuicui](https://ricuicui.com). Nous voulions savoir ce qu'il apporte sur un ordinateur ordinaire, et ce qu'il n'apporte pas.
+Aujourd'hui, l'IA en local veut presque toujours dire un grand modèle de langue (LLM) et une carte graphique. Un LLM prédit le *mot* suivant et refait tout son calcul, sur des milliards de paramètres, à chaque mot lu ou écrit. L'idée JEPA (*Joint Embedding Predictive Architecture*, proposée par Yann LeCun prend un autre chemin : le modèle apprend à représenter le *sens* d'une phrase par une courte liste de nombres, et à prédire le sens de ce qui vient ensuite, sans passer par les mots. Pioupiou JEPA est un petit modèle construit sur cette idée, écrit en Rust, intégré à [Ricuicui](https://ricuicui.com). Nous voulions savoir ce qu'il apporte sur un ordinateur ordinaire, et ce qu'il n'apporte pas.
 
 ### Le dispositif
 
