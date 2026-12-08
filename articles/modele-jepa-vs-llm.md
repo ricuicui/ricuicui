@@ -88,15 +88,6 @@ Pioupiou a aussi passé 33 tests publics sans les LLM. Il est bon sur la classif
 ### Conclusion
 
 Sur le terrain pour lequel il est fait (comprendre une demande, relever des informations, calculer), un petit modèle JEPA sur le seul processeur fait mieux que des LLM de 4 et 12 milliards de paramètres sur la carte graphique, et des centaines à des milliers de fois plus vite. Ce n'est pas un LLM en plus petit : il prédit le sens, pas le mot suivant. Il lui reste à apprendre à traduire, à résumer, à raisonner et à savoir s'abstenir, et les tests le disent sans détour. Pour un assistant local, rapide, privé et qui tourne sur n'importe quel ordinateur, c'est une vraie alternative.
-
-### Sources
-
-- Yann LeCun, *A Path Towards Autonomous Machine Intelligence* (2022) : https://openreview.net/forum?id=BZ5a1r-kVsf
-- Assran et al., *Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture* (I-JEPA, 2023) : https://arxiv.org/abs/2301.08243
-- llama.cpp : https://github.com/ggml-org/llama.cpp
-- Qwen3 4B : https://huggingface.co/Qwen/Qwen3-4B
-- Gemma : https://ai.google.dev/gemma
-
 ---
 
 ## In English
@@ -184,11 +175,3 @@ Pioupiou also took 33 public tests without the LLMs. It does well on learned cla
 ### Conclusion
 
 On the ground it was built for (understanding requests, extracting information, calculating), a small JEPA model on the CPU alone does better than 4- and 12-billion-parameter LLMs on the GPU, and hundreds to thousands of times faster. It is not a smaller LLM: it predicts meaning, not the next word. It still has to learn to translate, summarise, reason and know when to abstain, and the tests say so plainly. For a local assistant that is fast, private and runs on any computer, it is a real alternative.
-
-### Sources
-
-- Yann LeCun, *A Path Towards Autonomous Machine Intelligence* (2022): https://openreview.net/forum?id=BZ5a1r-kVsf
-- Assran et al., *Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture* (I-JEPA, 2023): https://arxiv.org/abs/2301.08243
-- llama.cpp: https://github.com/ggml-org/llama.cpp
-- Qwen3 4B: https://huggingface.co/Qwen/Qwen3-4B
-- Gemma: https://ai.google.dev/gemma
