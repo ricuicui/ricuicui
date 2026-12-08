@@ -15,7 +15,7 @@ Aujourd'hui, l'IA en local veut presque toujours dire un grand modèle de langue
 
 - **Machine** : Mac mini, puce Apple M6, 16 Go de mémoire unifiée.
 - **Pioupiou JEPA v1.7** : processeur seul, sans carte graphique. Mesuré le 3 décembre 2026.
-- **[Qwen3 4B](https://huggingface.co/Qwen/Qwen3-4B)** (Q4_K_M) et **[Gemma 4 12B](https://ai.google.dev/gemma)** (instruct QAT, UD-Q4_K_XL) dans [llama.cpp](https://github.com/ggml-org/llama.cpp) : toutes les couches sur la carte graphique, température 0, réflexion coupée, une demande à la fois, même consigne pour tous. Leurs réponses ont été enregistrées en novembre 2026 sur la même machine et n'ont pas été refaites pour la v1.7.
+- **Qwen3** (Q4_K_M) et **Gemma 4 12B** (instruct QAT, UD-Q4_K_XL) dans [llama.cpp](https://github.com/ggml-org/llama.cpp) : toutes les couches sur la carte graphique, température 0, réflexion coupée, une demande à la fois, même consigne pour tous. Leurs réponses ont été enregistrées en novembre 2026 sur la même machine et n'ont pas été refaites pour la v1.7.
 - **Tâches** : 18 404 au total. Pioupiou passe jusqu'à 500 tâches par test ; les LLM, plus lents, une partie de ces tâches (de 92 à 300 selon le test). Tirées par un programme, jamais choisies à la main.
 - **Notation** : la mesure habituelle de la recherche pour chaque test (exactitude, chrF++, ROUGE-L, F1, IFEval strict). Une abstention compte comme une erreur. Intervalles de confiance à 95 % et significativité par tirages au hasard (1 000 tirages, comparaison appariée).
 
@@ -96,13 +96,13 @@ Sur le terrain pour lequel il est fait (comprendre une demande, relever des info
 
 ### Why this test
 
-Local AI today almost always means a large language model (LLM) and a graphics card. An LLM predicts the next *word* and reruns its whole network, billions of parameters, for every token it reads or writes. The JEPA idea (*Joint Embedding Predictive Architecture*, proposed by [Yann LeCun](https://openreview.net/forum?id=BZ5a1r-kVsf)) takes another path: the model learns to represent the *meaning* of a sentence as a short list of numbers and to predict the meaning of what comes next, without going through words. Pioupiou JEPA is a small model built on that idea, written in Rust and built into [Ricuicui](https://ricuicui.com/en/). We wanted to know what it brings to an ordinary computer, and what it doesn't.
+Local AI today almost always means a large language model (LLM) and a graphics card. An LLM predicts the next *word* and reruns its whole network, billions of parameters, for every token it reads or writes. The JEPA idea (*Joint Embedding Predictive Architecture*, proposed by Yann LeCun takes another path: the model learns to represent the *meaning* of a sentence as a short list of numbers and to predict the meaning of what comes next, without going through words. Pioupiou JEPA is a small model built on that idea, written in Rust and built into [Ricuicui](https://ricuicui.com/en/). We wanted to know what it brings to an ordinary computer, and what it doesn't.
 
 ### The setup
 
 - **Machine:** Mac mini, Apple M6, 16 GB of unified memory.
 - **Pioupiou JEPA v1.7:** CPU only, no graphics card. Measured on 3 December 2026.
-- **[Qwen3 4B](https://huggingface.co/Qwen/Qwen3-4B)** (Q4_K_M) and **[Gemma 4 12B](https://ai.google.dev/gemma)** (instruct QAT, UD-Q4_K_XL) in [llama.cpp](https://github.com/ggml-org/llama.cpp): all layers on the GPU, temperature 0, thinking off, one request at a time, same instructions for all. Their answers were recorded in November 2026 on the same machine and were not rerun for v1.7.
+- **Qwen3 4B** (Q4_K_M) and **Gemma 4 12B** (instruct QAT, UD-Q4_K_XL) in llama.cpp: all layers on the GPU, temperature 0, thinking off, one request at a time, same instructions for all. Their answers were recorded in November 2026 on the same machine and were not rerun for v1.7.
 - **Tasks:** 18,404 in total. Pioupiou takes up to 500 tasks per test; the slower LLMs take a subset of them (92 to 300 depending on the test). Drawn by a program, never picked by hand.
 - **Scoring:** the usual research metric for each test (accuracy, chrF++, ROUGE-L, F1, strict IFEval). An abstention counts as a mistake. 95% confidence intervals and significance from 1,000 paired bootstrap resamples.
 
